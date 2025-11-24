@@ -1,0 +1,53 @@
+# --- Build directories ---
+/build/
+/out/
+/cmake-build-debug/
+/cmake-build-release/
+/cmake-build-*/
+
+# --- CMake generated files ---
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+*.ninja
+*.ninja_deps
+*.ninja_log
+
+# --- Executables and compiled output ---
+*.exe
+*.dll
+*.lib
+*.so
+*.a
+*.obj
+*.o
+*.pch
+*.pdb
+*.ilk
+
+# --- Logs ---
+*.log
+
+# --- CLion / JetBrains IDE ---
+.idea/
+*.iml
+
+# --- Visual Studio files ---
+.vs/
+*.VC.db
+*.VC.opendb
+
+# --- vcpkg directories ---
+/vcpkg_installed/
+/installed/
+/packages/
+
+# --- OS system files ---
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
